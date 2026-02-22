@@ -1,0 +1,30 @@
+{
+  "name": "atividade1",
+  "version": "1.0.0",
+  "description": "Atividade 1",
+  "keywords": [
+    "http",
+    "express",
+    "node",
+    "PPI"
+  ],
+  "type": "module",
+  "homepage": "https://github.com/Drakela2021/Atividade1#readme",
+  "bugs": {
+    "url": "https://github.com/Drakela2021/Atividade1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Drakela2021/Atividade1.git"
+  },
+  "license": "ISC",
+  "author": "Eick Ricardo Custodio Ordoni",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
